@@ -26,9 +26,9 @@ jobs:
         run: |
           java -jar bob.jar --platform armv7-android --architectures armv7-android,arm64-android \
             --archive --variant debug \
-            resolve distclean build bundle --bundle-output build/bundle
+            resolve distclean build bundle --bundle-output output
 
       - uses: actions/upload-artifact@v4
         with:
           name: tapgame-apk
-          path: build/bundle/**/*.apk
+          path: output/**/*.apk
