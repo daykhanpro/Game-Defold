@@ -1,0 +1,17 @@
+[project]
+title = Tap Game
+
+[bootstrap]
+main_collection = /main/main.collectionc
+
+[display]
+width = 720
+height = 1280
+high_dpi = 1
+
+[input]
+game_binding = /input/game.input_bindingc
+
+[android]
+package = com.example.tapgame
+version_code = 1
